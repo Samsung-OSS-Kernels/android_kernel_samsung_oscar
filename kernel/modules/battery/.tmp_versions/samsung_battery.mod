@@ -1,0 +1,2 @@
+/home/lsm310/jaehee/perforce/ANRD_MAIN/Eclair/project/Oscar/integration/kernel/modules/battery/samsung_battery.ko
+/home/lsm310/jaehee/perforce/ANRD_MAIN/Eclair/project/Oscar/integration/kernel/modules/battery/battery_monitor.o /home/lsm310/jaehee/perforce/ANRD_MAIN/Eclair/project/Oscar/integration/kernel/modules/battery/charger_max8845.o /home/lsm310/jaehee/perforce/ANRD_MAIN/Eclair/project/Oscar/integration/kernel/modules/battery/fuelgauge_max17040.o

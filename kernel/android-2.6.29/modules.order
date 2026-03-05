@@ -1,0 +1,8 @@
+kernel/crypto/pcbc.ko
+kernel/drivers/usb/gadget/g_zero.ko
+kernel/drivers/usb/gadget/g_file_storage.ko
+kernel/drivers/usb/gadget/g_android.ko
+kernel/drivers/usb/gadget/g_android_adb_acm.ko
+kernel/drivers/usb/gadget/g_serial_softmodem.ko
+kernel/drivers/switch/switch_sio.ko
+kernel/drivers/hid/hid-dummy.ko

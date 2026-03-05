@@ -1,0 +1,1 @@
+cmd_usr/initramfs_data.cpio.gz := /bin/bash /home/junehee.yun/Perforce_JF3/ANRD_MAIN/Eclair/project/Oscar/integration/kernel/android-2.6.29/scripts/gen_initramfs_list.sh -o usr/initramfs_data.cpio.gz   -d

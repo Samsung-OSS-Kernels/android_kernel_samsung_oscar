@@ -1,0 +1,1 @@
+cmd_drivers/usb/gadget/g_serial_softmodem.ko := arm-none-linux-gnueabi-ld -EL -r   --build-id -o drivers/usb/gadget/g_serial_softmodem.ko drivers/usb/gadget/g_serial_softmodem.o drivers/usb/gadget/g_serial_softmodem.mod.o

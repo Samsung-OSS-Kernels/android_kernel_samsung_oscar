@@ -1,0 +1,43 @@
+#
+# IF101 device configuration
+#
+
+menu "Innofidei IFxxx CMMB Chip Support"
+
+menuconfig INNODEV_V2
+	tristate 'Innofidei IFxxx common driver support'
+	default y
+	depends on SYSFS
+	help
+	  This enables Innofidei IFxxx common driver to work.
+
+if INNODEV_V2
+
+config INNODEV_V2_DEBUG
+	bool "dump debug msgs"
+	default n
+	depends on INNODEV_V2
+	help
+	  Enable/disable the trace information print on the console for debug.
+		
+	  If release the software, you can disable this option.
+
+config INNODEV_IF202
+	tristate 'Innofidei IF202 chip support'
+	default y
+	depends on (ARCH_PXA || ARCH_OPXA3) && PXA_SSP
+	help
+	  This enables Innofidei IF202 to work.
+
+	  The IF202 need to donwload firmware through SPI interface before work.
+
+config INNODEV_SPIONLY
+	tristate 'Innofidei IF202 chip SPI only mode support'
+	default y
+	depends on INNODEV_IF202
+	help
+	  This enables Innofidei IF202 to work on SPI only mode.
+
+endif # INNODEV_V2
+
+endmenu

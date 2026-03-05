@@ -1,0 +1,1 @@
+cmd_drivers/media/innodev_v2/innodev/innodev.o := arm-none-linux-gnueabi-ld -EL    -r -o drivers/media/innodev_v2/innodev/innodev.o drivers/media/innodev_v2/innodev/inno_core.o drivers/media/innodev_v2/innodev/inno_lgxchar.o drivers/media/innodev_v2/innodev/mmis_cmdset.o drivers/media/innodev_v2/innodev/inno_spi.o 

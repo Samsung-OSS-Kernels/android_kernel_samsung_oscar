@@ -1,0 +1,1 @@
+cmd_drivers/usb/otg/microusbic/built-in.o :=  arm-none-linux-gnueabi-ld -EL    -r -o drivers/usb/otg/microusbic/built-in.o drivers/usb/otg/microusbic/microusbic_freescale.o drivers/usb/otg/microusbic/microusbic_core.o 

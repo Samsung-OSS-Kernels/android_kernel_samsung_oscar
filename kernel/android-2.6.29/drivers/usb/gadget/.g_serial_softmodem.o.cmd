@@ -1,0 +1,1 @@
+cmd_drivers/usb/gadget/g_serial_softmodem.o := arm-none-linux-gnueabi-ld -EL    -r -o drivers/usb/gadget/g_serial_softmodem.o drivers/usb/gadget/serial_softmodem.o drivers/usb/gadget/epautoconf.o drivers/usb/gadget/config.o drivers/usb/gadget/usbstring.o 

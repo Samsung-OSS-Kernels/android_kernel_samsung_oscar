@@ -1,0 +1,56 @@
+#!/bin/sh
+##
+# Project Name : Samsung Android Build Script
+#
+# Copyright 2009 by Samsung Electronics, Inc.
+# All rights reserved.
+#
+# Project Description :
+##
+ 
+##
+# File Name : android_kernel_patch
+#
+# File Description :
+#
+# Author : Joo, Young Jin (#4349, youngjin79.joo@samsung.com)
+# Dept : Symbian Lab. (Open OS S/W Group)
+# Created Date : 28/Sep./2009
+# Version : Nightmare
+##
+ 
+KERNEL_VERSION=26
+ 
+DIR_SRC_KERNEL_CURRENT="../../../../android-2.6.29"
+DIR_SRC_BUILD_CURRENT="../../../src/src_linustore"
+ 
+SYMLINK_KERNEL_CURRENT="kernel_current"
+SYMLINK_BUILD_CURRENT="build_current"
+ 
+CMD_FTL_INSTALL=${SYMLINK_BUILD_CURRENT}/scripts/ftl_install.sh
+CMD_RFS_INSTALL=${SYMLINK_BUILD_CURRENT}/scripts/rfs_install.sh
+ 
+ln -s $DIR_SRC_KERNEL_CURRENT $SYMLINK_KERNEL_CURRENT
+ln -s $DIR_SRC_BUILD_CURRENT $SYMLINK_BUILD_CURRENT
+ 
+if [ ! -e $CMD_FTL_INSTALL ]; then
+    echo "Can't find ${CMD_FTL_INSTALL} command"
+    cd $DIR_CWD
+    exit 1
+else
+    echo "Install FTL"
+    $CMD_FTL_INSTALL $KERNEL_VERSION
+fi
+ 
+if [ ! -e $CMD_RFS_INSTALL ]; then
+    echo "Can't find ${CMD_RFS_INSTALL} command"
+    cd $DIR_CWD
+    exit 2
+else
+    echo "Install RFS"
+    $CMD_RFS_INSTALL $KERNEL_VERSION
+fi
+ 
+cd $DIR_CWD
+exit 0
+

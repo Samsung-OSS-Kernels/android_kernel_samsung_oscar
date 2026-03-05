@@ -1,0 +1,1 @@
+cmd_drivers/usb/gadget/g_android_adb_acm.ko := arm-none-linux-gnueabi-ld -EL -r   --build-id -o drivers/usb/gadget/g_android_adb_acm.ko drivers/usb/gadget/g_android_adb_acm.o drivers/usb/gadget/g_android_adb_acm.mod.o

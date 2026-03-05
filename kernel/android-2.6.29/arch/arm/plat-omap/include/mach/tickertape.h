@@ -1,0 +1,62 @@
+#ifndef __TICKER_HEADER__
+#define __TICKER_HEADER__
+
+//#include "mux-omap3.h"
+
+extern u32 hw_revision;
+
+
+
+
+
+#define CONFIG_TICKER_EMU00		0	/* EMUL00 */
+#define CONFIG_TICKER_EMU01		1	/* EMUL01 */
+
+#define CONFIG_TICKER_REV00		5	/* REV00 REAL*/
+#define CONFIG_TICKER_REV01		10	/* REV01 REAL*/
+#define CONFIG_TICKER_REV02		20	/* REV02 REAL*/
+#define CONFIG_TICKER_REV03		30	/* REV03 REAL*/
+
+
+#define CONFIG_TICKER_REV			CONFIG_TICKERTAPE_HW_REV
+
+
+#if   (CONFIG_TICKER_REV == CONFIG_TICKER_EMU00)
+#define CONFIG_TICKER_BOARD_REV 0
+#define CONFIG_REV_STR				"EMUL00"
+#elif (CONFIG_TICKER_REV == CONFIG_TICKER_EMU01)
+#define CONFIG_TICKER_BOARD_REV 1
+#define CONFIG_REV_STR				"EMUL01"
+#elif (CONFIG_TICKER_REV == CONFIG_TICKER_REV00)
+#define CONFIG_TICKER_BOARD_REV 5
+#define CONFIG_REV_STR				"REV 00-REAL"
+#elif (CONFIG_TICKER_REV == CONFIG_TICKER_REV01)
+#define CONFIG_TICKER_BOARD_REV 10
+#define CONFIG_REV_STR				"REV 01-REAL"
+#elif (CONFIG_TICKER_REV == CONFIG_TICKER_REV02)
+#define CONFIG_TICKER_BOARD_REV 20
+#define CONFIG_REV_STR				"REV 02-REAL"
+#elif (CONFIG_TICKER_REV == CONFIG_TICKER_REV03)
+#define CONFIG_TICKER_BOARD_REV 30
+#define CONFIG_REV_STR				"REV 03-REAL"
+#else
+#error	"not supported revision"
+#endif
+
+/*
+ * Partition Information
+ */
+
+#define BOOT_PART_ID			0
+#define CSA_PART_ID			1	/* Configuration Save Area */
+#define SBL_PART_ID			2
+#define PARAM_PART_ID			3
+#define KERNEL_PART_ID			4
+#define RAMDISK_PART_ID			5
+#define FILESYSTEM_PART_ID		6
+#define FILESYSTEM2_PART_ID		7
+
+#define TEMP_PART_ID			8	/* Temp Area for FOTA */
+
+
+#endif
